@@ -1,5 +1,7 @@
 <!-- Ciallo～(∠・ω< )⌒★ -->
 
+> [!IMPORTANT]
+> ### Google is taking away your rights to install apps on your phone. We need your help. [Learn more on keepandroidopen.org >](https://keepandroidopen.org/)
 
 <div align="center">
   <a href="https://readme-typing-svg.demolab.com/" target="_blank">
